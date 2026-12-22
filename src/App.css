@@ -104,7 +104,7 @@
   align-items: center;
   overflow: hidden;
   background:
-    radial-gradient(ellipse at 76% 18%, rgb(44 62 49 / 35%), transparent 42%),
+    radial-gradient(ellipse at 76% 18%, rgb(44 62 49 / 40%), transparent 42%),
     #0d1310;
 }
 
@@ -117,14 +117,14 @@
 
 .hero-background {
   background:
-    radial-gradient(ellipse at 76% 12%, rgb(50 71 55 / 32%), transparent 38%),
+    radial-gradient(ellipse at 76% 12%, rgb(50 71 55 / 40%), transparent 38%),
     linear-gradient(135deg, #0d1310, #111a14 54%, #101712);
 }
 
 .hero-background::after {
   content: "";
   background:
-    radial-gradient(ellipse at 48% 43%, rgb(10 15 12 / 36%), rgb(10 15 12 / 74%) 72%),
+    radial-gradient(ellipse at 48% 43%, rgb(10 15 12 / 32%), rgb(10 15 12 / 70%) 72%),
     linear-gradient(90deg, rgb(9 14 11 / 60%), transparent 88%);
   pointer-events: none;
 }
@@ -132,7 +132,7 @@
 .hero-glitch {
   position: absolute;
   inset: 0;
-  opacity: 0.48;
+  opacity: 0.56;
 }
 
 .hero-content {
@@ -365,10 +365,6 @@
 
 .about-copy .text-link {
   margin-top: 1.4rem;
-}
-
-.home-about {
-  padding-block: clamp(4.5rem, 8vw, 7rem);
 }
 
 .featured-section {

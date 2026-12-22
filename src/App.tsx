@@ -381,7 +381,7 @@ function HomePage() {
               dpr={1}
               speed={0.22}
               density={0.28}
-              baseOpacity={0.12}
+              baseOpacity={0.14}
               glitchAmount={0.18}
               interactive={false}
               clickEffect="none"
@@ -480,26 +480,6 @@ function HomePage() {
         <span className="hero-index" aria-hidden="true">
           Natal, RN · Brasil
         </span>
-      </section>
-
-      <section className="section about-section home-about" data-reveal>
-        <div className="page-width wrap section-grid">
-          <div className="section-heading">
-            <p className="section-kicker">Sobre</p>
-            <h2>Do dado à tela.</h2>
-          </div>
-          <div className="about-copy">
-            <p>
-              Estudante de Tecnologia da Informação na UFRN e pesquisador
-              PIBIC. Construo aplicações web e serviços com código claro,
-              dados relacionais e documentação acessível.
-            </p>
-            <Link className="text-link" to="/sobre">
-              Saiba mais sobre mim
-              <ArrowUpRight aria-hidden="true" size={17} />
-            </Link>
-          </div>
-        </div>
       </section>
 
       <section className="section featured-section home-featured" data-reveal>
