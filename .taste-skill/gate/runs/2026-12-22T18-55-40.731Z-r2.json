@@ -1,0 +1,605 @@
+{
+  "at": "2026-12-22T18:55:40.731Z",
+  "status": "fail",
+  "round": 2,
+  "quick": false,
+  "reused": false,
+  "page": "http://127.0.0.1:4173/",
+  "fingerprint": "b4716cb8a56a807e",
+  "checkFingerprint": "b4716cb8a56a807e",
+  "asks": [
+    {
+      "ask": "Enviar e-mail",
+      "id": "contato",
+      "outcome": "send",
+      "legacy": false,
+      "state": "pretends",
+      "detail": "\"Enviar e-mail\" leads to mailto:joaopaulomedeiros2021@gmail.com with no receiving form",
+      "line": "Enviar e-mail -> send — pretends: \"Enviar e-mail\" leads to mailto:joaopaulomedeiros2021@gmail.com with no receiving form"
+    },
+    {
+      "ask": "Ver código no GitHub",
+      "id": "projetos",
+      "outcome": "go",
+      "legacy": false,
+      "state": "works",
+      "line": "Ver código no GitHub -> go — works"
+    },
+    {
+      "ask": "Ver reconhecimentos e pesquisa",
+      "id": "pesquisa",
+      "outcome": "show",
+      "legacy": false,
+      "state": "works",
+      "line": "Ver reconhecimentos e pesquisa -> show — works"
+    }
+  ],
+  "fails": [
+    {
+      "check": "edge-left",
+      "where": "#sobre div.about-copy \"Estudante do Bacharelado em Tecn\"",
+      "msg": "starts at x 671.1; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#sobre div.about-copy \"Estudante do Bacharelado em Tecn\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#sobre p \"Estudante do Bacharelado em Tecn\"",
+      "msg": "starts at x 671.1; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#sobre p \"Estudante do Bacharelado em Tecn\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#sobre p.about-aside \"Interesse em construir aplicaçõe\"",
+      "msg": "starts at x 671.1; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#sobre p.about-aside \"Interesse em construir aplicaçõe\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#projetos h3 \"SistemaChamadosAPI\"",
+      "msg": "starts at x 828.8; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#projetos h3 \"SistemaChamadosAPI\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#projetos p \"API RESTful completa (CRUD) para\"",
+      "msg": "starts at x 828.8; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#projetos p \"API RESTful completa (CRUD) para\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#projetos ul.technology-list \"C#ASP.NET CoreEntity Framework C\"",
+      "msg": "starts at x 828.8; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#projetos ul.technology-list \"C#ASP.NET CoreEntity Framework C\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#stack h3 \"Front-end & Ferramentas\"",
+      "msg": "starts at x 954.5; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#stack h3 \"Front-end & Ferramentas\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#stack ul \"HTML5CSS3JavaScriptTypeScriptRea\"",
+      "msg": "starts at x 954.5; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#stack ul \"HTML5CSS3JavaScriptTypeScriptRea\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#abordagem div.practice-copy \"Dos endpoints CRUD e da document\"",
+      "msg": "starts at x 671.1; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#abordagem div.practice-copy \"Dos endpoints CRUD e da document\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#abordagem p \"Dos endpoints CRUD e da document\"",
+      "msg": "starts at x 671.1; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#abordagem p \"Dos endpoints CRUD e da document\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#pesquisa p \"2x 1º Lugar na Mostra de REDs e \"",
+      "msg": "starts at x 403.1; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#pesquisa p \"2x 1º Lugar na Mostra de REDs e \""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#pesquisa p \"Artigo “Torre de Desafios” (Ctrl\"",
+      "msg": "starts at x 403.1; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#pesquisa p \"Artigo “Torre de Desafios” (Ctrl\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#pesquisa p \"Pesquisador PIBIC (CNPq) no eSTE\"",
+      "msg": "starts at x 403.1; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#pesquisa p \"Pesquisador PIBIC (CNPq) no eSTE\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#contato div.contact-actions \"Enviar e-mailAbrir GitHub\"",
+      "msg": "starts at x 828.9; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#contato div.contact-actions \"Enviar e-mailAbrir GitHub\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "footer.site-footer span \"Desenvolvimento de software · Na\"",
+      "msg": "starts at x 1054.8; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "footer.site-footer span \"Desenvolvimento de software · Na\""
+      ]
+    },
+    {
+      "check": "ask-outcome",
+      "msg": "\"Enviar e-mail\" at #contato: \"Enviar e-mail\" leads to mailto:joaopaulomedeiros2021@gmail.com with no receiving form.",
+      "fix": "Supply the fields and receiving endpoint, or open an email draft (the form's action a mailto:) whose button says the action and that an email opens (\"Book a table by email\"), with no line under it, and list the endpoint under Client must supply. (references/copy.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy #contato (send)",
+      "exact": true,
+      "ids": [
+        "ask-outcome"
+      ],
+      "wheres": [
+        "copy #contato (send)"
+      ]
+    }
+  ],
+  "warns": [
+    {
+      "check": "own-count",
+      "where": "page",
+      "msg": "8 sections include 1 own sections",
+      "fix": "layout-v4.md",
+      "widths": [
+        1440,
+        390
+      ],
+      "from": "layout",
+      "wheres": [
+        "page"
+      ]
+    },
+    {
+      "check": "thin-section",
+      "where": "#contato",
+      "msg": "16 words outside headings. Merge with a neighbour or show the fact that earns this section.",
+      "fix": "layout-v4.md",
+      "widths": [
+        1440,
+        390
+      ],
+      "from": "layout",
+      "wheres": [
+        "#contato"
+      ]
+    },
+    {
+      "check": "photo-product",
+      "where": "section \"ControleFinanceiroCLI\"",
+      "msg": "the heading names controlefinanceirocli (a product on the fact sheet); the section's picture identifies \"Interface de teste de uma API REST com endpoints e resposta JSON. Pági\"",
+      "fix": "show the controlefinanceirocli in a photograph, drawing or working view and name it in the accessible description",
+      "widths": [],
+      "wheres": [
+        "section \"ControleFinanceiroCLI\"",
+        "section \"Projeto-Pratico-POO-TS\""
+      ]
+    }
+  ],
+  "crashed": [
+    "consistency.mjs gave no report (exit 2: consistency: timed out after 6.3 min at 1440px, the screens block (the browser had not answered Runtime.evaluate on \"(async function formGroundProbe(N) { const H = innerHeight, ...\" for 3 s), on http://127.0.0.1:4173/. Its Chrome was stopped and the page was n)"
+  ],
+  "seconds": {
+    "consistency": 376,
+    "layout": 31
+  },
+  "composed": null,
+  "licensed": [],
+  "report": [],
+  "quiet": [],
+  "open": [
+    {
+      "check": "edge-left",
+      "where": "#sobre div.about-copy \"Estudante do Bacharelado em Tecn\"",
+      "msg": "starts at x 671.1; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#sobre div.about-copy \"Estudante do Bacharelado em Tecn\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#sobre p \"Estudante do Bacharelado em Tecn\"",
+      "msg": "starts at x 671.1; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#sobre p \"Estudante do Bacharelado em Tecn\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#sobre p.about-aside \"Interesse em construir aplicaçõe\"",
+      "msg": "starts at x 671.1; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#sobre p.about-aside \"Interesse em construir aplicaçõe\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#projetos h3 \"SistemaChamadosAPI\"",
+      "msg": "starts at x 828.8; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#projetos h3 \"SistemaChamadosAPI\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#projetos p \"API RESTful completa (CRUD) para\"",
+      "msg": "starts at x 828.8; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#projetos p \"API RESTful completa (CRUD) para\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#projetos ul.technology-list \"C#ASP.NET CoreEntity Framework C\"",
+      "msg": "starts at x 828.8; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#projetos ul.technology-list \"C#ASP.NET CoreEntity Framework C\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#stack h3 \"Front-end & Ferramentas\"",
+      "msg": "starts at x 954.5; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#stack h3 \"Front-end & Ferramentas\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#stack ul \"HTML5CSS3JavaScriptTypeScriptRea\"",
+      "msg": "starts at x 954.5; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#stack ul \"HTML5CSS3JavaScriptTypeScriptRea\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#abordagem div.practice-copy \"Dos endpoints CRUD e da document\"",
+      "msg": "starts at x 671.1; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#abordagem div.practice-copy \"Dos endpoints CRUD e da document\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#abordagem p \"Dos endpoints CRUD e da document\"",
+      "msg": "starts at x 671.1; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#abordagem p \"Dos endpoints CRUD e da document\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#pesquisa p \"2x 1º Lugar na Mostra de REDs e \"",
+      "msg": "starts at x 403.1; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#pesquisa p \"2x 1º Lugar na Mostra de REDs e \""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#pesquisa p \"Artigo “Torre de Desafios” (Ctrl\"",
+      "msg": "starts at x 403.1; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#pesquisa p \"Artigo “Torre de Desafios” (Ctrl\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#pesquisa p \"Pesquisador PIBIC (CNPq) no eSTE\"",
+      "msg": "starts at x 403.1; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#pesquisa p \"Pesquisador PIBIC (CNPq) no eSTE\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#contato div.contact-actions \"Enviar e-mailAbrir GitHub\"",
+      "msg": "starts at x 828.9; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#contato div.contact-actions \"Enviar e-mailAbrir GitHub\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "footer.site-footer span \"Desenvolvimento de software · Na\"",
+      "msg": "starts at x 1054.8; the lines are 130 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "footer.site-footer span \"Desenvolvimento de software · Na\""
+      ]
+    },
+    {
+      "check": "ask-outcome",
+      "msg": "\"Enviar e-mail\" at #contato: \"Enviar e-mail\" leads to mailto:joaopaulomedeiros2021@gmail.com with no receiving form.",
+      "fix": "Supply the fields and receiving endpoint, or open an email draft (the form's action a mailto:) whose button says the action and that an email opens (\"Book a table by email\"), with no line under it, and list the endpoint under Client must supply. (references/copy.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy #contato (send)",
+      "exact": true,
+      "ids": [
+        "ask-outcome"
+      ],
+      "wheres": [
+        "copy #contato (send)"
+      ]
+    }
+  ],
+  "waivers": [],
+  "waived": []
+}

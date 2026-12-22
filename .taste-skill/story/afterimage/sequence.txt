@@ -1,0 +1,26 @@
+Copy approved from the brief; keep every section factual and in Portuguese.
+
+Hero
+Name, exact professional title, Natal/RN, and direct email and GitHub actions.
+
+Sobre
+Use the supplied biography verbatim. Keep research as context, not the lead.
+
+Projeto em destaque
+SistemaChamadosAPI first: description, complete stack, Swagger image, and GitHub profile link.
+
+Outros projetos
+Keep the remaining five projects in the supplied order, with their full descriptions and technologies.
+
+Stack
+Three groups exactly as supplied: Back-end, Banco de Dados, Front-end & Ferramentas.
+
+Prática técnica
+Connect APIs, relational persistence, and web delivery to evidence in the listed projects.
+
+Reconhecimentos & Pesquisa
+Include both Ctrl+E first places and co-chair role, article/submissions, and PIBIC/eSTEAMuLab.
+Mention IoT only briefly as secondary research context.
+
+Contato
+Close with the same direct email and GitHub actions. No form or invented repository URLs.

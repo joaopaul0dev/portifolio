@@ -1,0 +1,11 @@
+{
+ "page": null,
+ "url": "http://127.0.0.1:4173/",
+ "root": "dist",
+ "kind": null,
+ "category": "Portfólio de desenvolvimento Back-end e Fullstack",
+ "primary": "Contato por e-mail",
+ "rounds": 3,
+ "start": "2026-12-22T18:29:41.909Z",
+ "by": "gate.mjs --start"
+}

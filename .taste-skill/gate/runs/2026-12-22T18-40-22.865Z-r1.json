@@ -1,0 +1,218 @@
+{
+  "at": "2026-12-22T18:40:22.865Z",
+  "status": "fail",
+  "round": 1,
+  "quick": false,
+  "reused": false,
+  "page": "http://127.0.0.1:4173/",
+  "fingerprint": "383cc7bbfc441e1b",
+  "checkFingerprint": "383cc7bbfc441e1b",
+  "asks": [],
+  "fails": [
+    {
+      "check": "container",
+      "where": "page",
+      "msg": "no .wrap",
+      "fix": "put the content in one .wrap",
+      "widths": [
+        1440,
+        390
+      ],
+      "from": "layout",
+      "ids": [
+        "container"
+      ],
+      "wheres": [
+        "page"
+      ]
+    },
+    {
+      "check": "copy-notes",
+      "msg": "no copy notes: .taste-skill/copy.md is missing beside the page (or one or two folders up)",
+      "fix": "before the page, copy the block in references/copy.md (The copy notes) to .taste-skill/copy.md and fill the fact sheet, the voice card and the draft (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \".taste-skill/copy.md\"",
+      "exact": true,
+      "ids": [
+        "copy-notes"
+      ],
+      "wheres": [
+        "copy x1: \".taste-skill/copy.md\""
+      ]
+    },
+    {
+      "check": "brief-ask",
+      "msg": "the copy notes need an Asks: block with a mapping",
+      "fix": "write each ask as \"- ask -> #id : outcome\" using play, go, send, file or show (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"Asks:\"",
+      "exact": true,
+      "ids": [
+        "brief-ask"
+      ],
+      "wheres": [
+        "copy x1: \"Asks:\""
+      ]
+    },
+    {
+      "check": "caption",
+      "msg": "a picture may carry one short fact line",
+      "fix": "use one .fact-line of at most 60 characters for a name, place, size, year or price (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"Documentação Swagger\"",
+      "exact": true,
+      "ids": [
+        "caption"
+      ],
+      "wheres": [
+        "copy x1: \"Documentação Swagger\""
+      ]
+    },
+    {
+      "check": "signature-notes",
+      "where": ".taste-skill/copy.md",
+      "msg": "the notes name no signature move: the one thing a visitor will remember from this page, and how it is made",
+      "fix": "write one line in .taste-skill/copy.md: Signature: #<section id> | <what a visitor will remember, from the brief and your own idea, not from a list> | <how: the craft moves and tools it takes> (SKILL.md step 3)",
+      "widths": [],
+      "ids": [
+        "signature-notes"
+      ],
+      "wheres": [
+        ".taste-skill/copy.md"
+      ]
+    },
+    {
+      "check": "signature-unmarked",
+      "where": "the page",
+      "msg": "no section is marked data-signature",
+      "fix": "put data-signature (and data-own) on the section that carries the signature move",
+      "widths": [],
+      "ids": [
+        "signature-unmarked"
+      ],
+      "wheres": [
+        "the page"
+      ]
+    }
+  ],
+  "warns": [
+    {
+      "check": "copy-heading-echo",
+      "msg": "2 pairs of headings share a key phrase",
+      "fix": "each heading says its own thing: name the part, then let the line under it carry the claim; one phrase belongs to one heading (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x2: \"back end e web\", \"dado e web\"",
+      "exact": false,
+      "wheres": [
+        "copy x2: \"back end e web\", \"dado e web\""
+      ]
+    }
+  ],
+  "crashed": [
+    "consistency.mjs gave no report (exit 2: consistency: timed out after 6.3 min at 1440px, the screens block (the browser had not answered Runtime.evaluate on \"(async function formGroundProbe(N) { const H = innerHeight, ...\" for 8 s), on http://127.0.0.1:4173/. Its Chrome was stopped and the page was n)"
+  ],
+  "seconds": {
+    "consistency": 376,
+    "layout": 31
+  },
+  "composed": null,
+  "licensed": [],
+  "report": [],
+  "quiet": [],
+  "open": [
+    {
+      "check": "container",
+      "where": "page",
+      "msg": "no .wrap",
+      "fix": "put the content in one .wrap",
+      "widths": [
+        1440,
+        390
+      ],
+      "from": "layout",
+      "ids": [
+        "container"
+      ],
+      "wheres": [
+        "page"
+      ]
+    },
+    {
+      "check": "copy-notes",
+      "msg": "no copy notes: .taste-skill/copy.md is missing beside the page (or one or two folders up)",
+      "fix": "before the page, copy the block in references/copy.md (The copy notes) to .taste-skill/copy.md and fill the fact sheet, the voice card and the draft (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \".taste-skill/copy.md\"",
+      "exact": true,
+      "ids": [
+        "copy-notes"
+      ],
+      "wheres": [
+        "copy x1: \".taste-skill/copy.md\""
+      ]
+    },
+    {
+      "check": "brief-ask",
+      "msg": "the copy notes need an Asks: block with a mapping",
+      "fix": "write each ask as \"- ask -> #id : outcome\" using play, go, send, file or show (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"Asks:\"",
+      "exact": true,
+      "ids": [
+        "brief-ask"
+      ],
+      "wheres": [
+        "copy x1: \"Asks:\""
+      ]
+    },
+    {
+      "check": "caption",
+      "msg": "a picture may carry one short fact line",
+      "fix": "use one .fact-line of at most 60 characters for a name, place, size, year or price (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"Documentação Swagger\"",
+      "exact": true,
+      "ids": [
+        "caption"
+      ],
+      "wheres": [
+        "copy x1: \"Documentação Swagger\""
+      ]
+    },
+    {
+      "check": "signature-notes",
+      "where": ".taste-skill/copy.md",
+      "msg": "the notes name no signature move: the one thing a visitor will remember from this page, and how it is made",
+      "fix": "write one line in .taste-skill/copy.md: Signature: #<section id> | <what a visitor will remember, from the brief and your own idea, not from a list> | <how: the craft moves and tools it takes> (SKILL.md step 3)",
+      "widths": [],
+      "ids": [
+        "signature-notes"
+      ],
+      "wheres": [
+        ".taste-skill/copy.md"
+      ]
+    },
+    {
+      "check": "signature-unmarked",
+      "where": "the page",
+      "msg": "no section is marked data-signature",
+      "fix": "put data-signature (and data-own) on the section that carries the signature move",
+      "widths": [],
+      "ids": [
+        "signature-unmarked"
+      ],
+      "wheres": [
+        "the page"
+      ]
+    }
+  ],
+  "waivers": [],
+  "waived": []
+}

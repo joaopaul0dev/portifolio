@@ -1,0 +1,1442 @@
+{
+ "page": "http://127.0.0.1:4173/",
+ "at": "2026-12-22T19:05:25.346Z",
+ "seconds": 138,
+ "film": {
+  "stages": [],
+  "parts": []
+ },
+ "strip": [
+  {
+   "n": 1,
+   "y": 0,
+   "screens": 0
+  },
+  {
+   "n": 2,
+   "y": 550,
+   "screens": 0.61
+  },
+  {
+   "n": 3,
+   "y": 1000,
+   "screens": 1.11
+  },
+  {
+   "n": 4,
+   "y": 1350,
+   "screens": 1.5
+  },
+  {
+   "n": 5,
+   "y": 1800,
+   "screens": 2
+  },
+  {
+   "n": 6,
+   "y": 2250,
+   "screens": 2.5
+  },
+  {
+   "n": 7,
+   "y": 2700,
+   "screens": 3
+  },
+  {
+   "n": 8,
+   "y": 3150,
+   "screens": 3.5
+  },
+  {
+   "n": 9,
+   "y": 3600,
+   "screens": 4
+  },
+  {
+   "n": 10,
+   "y": 4050,
+   "screens": 4.5
+  },
+  {
+   "n": 11,
+   "y": 4500,
+   "screens": 5
+  },
+  {
+   "n": 12,
+   "y": 4950,
+   "screens": 5.5
+  },
+  {
+   "n": 13,
+   "y": 5400,
+   "screens": 6
+  },
+  {
+   "n": 14,
+   "y": 5522,
+   "screens": 6.14
+  }
+ ],
+ "views": [
+  {
+   "width": 1440,
+   "found": 7,
+   "sections": [
+    {
+     "id": "S1",
+     "sel": "section#inicio",
+     "y": 0,
+     "h": 850,
+     "w": 1440,
+     "cut": false
+    },
+    {
+     "id": "S2",
+     "sel": "section#sobre",
+     "y": 850,
+     "h": 557,
+     "w": 1440,
+     "cut": false
+    },
+    {
+     "id": "S3",
+     "sel": "section#projetos",
+     "y": 1407,
+     "h": 807,
+     "w": 1440,
+     "cut": false
+    },
+    {
+     "id": "S4",
+     "sel": "section.section.projects-section",
+     "y": 2213,
+     "h": 1849,
+     "w": 1440,
+     "cut": false
+    },
+    {
+     "id": "S5",
+     "sel": "section#stack",
+     "y": 4063,
+     "h": 584,
+     "w": 1440,
+     "cut": false
+    },
+    {
+     "id": "S6",
+     "sel": "section#abordagem",
+     "y": 4647,
+     "h": 496,
+     "w": 1440,
+     "cut": false
+    },
+    {
+     "id": "S7",
+     "sel": "section#pesquisa",
+     "y": 5143,
+     "h": 806,
+     "w": 1440,
+     "cut": false
+    },
+    {
+     "id": "S8",
+     "sel": "section#contato",
+     "y": 5949,
+     "h": 391,
+     "w": 1440,
+     "cut": false
+    },
+    {
+     "id": "S9",
+     "sel": "footer.site-footer",
+     "y": 6340,
+     "h": 82,
+     "w": 1440,
+     "cut": false
+    }
+   ],
+   "visuals": [
+    {
+     "type": "canvas",
+     "kind": "canvas",
+     "sel": "section#inicio > div.hero-background > div.relative.h-full > canvas.absolute.inset-0",
+     "section": "section#inicio",
+     "marks": [],
+     "r": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 850
+     },
+     "frame": {
+      "sel": "section#inicio > div.hero-background",
+      "self": false,
+      "why": "a gradient ground",
+      "r": {
+       "x": 0,
+       "y": 0,
+       "w": 1440,
+       "h": 850
+      },
+      "radius": 0,
+      "ground": "#0d1310",
+      "gradient": true,
+      "shadow": false,
+      "border": false
+     },
+     "behind": "#0d1310",
+     "canvasNote": "drawn by script",
+     "id": "D1",
+     "file": "d01.png",
+     "crop": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 874
+     },
+     "cut": false,
+     "fr": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 850
+     },
+     "px": {
+      "ground": "#0d1310",
+      "ink": 0.058282627735303606,
+      "insetCss": 2,
+      "frameCss": {
+       "w": 1440,
+       "h": 850
+      },
+      "bars": {
+       "rows": 1,
+       "cols": 0
+      },
+      "around": "#141c14",
+      "frameContrast": 1.08,
+      "edgeBars": {
+       "t": 0,
+       "b": 0,
+       "l": 0,
+       "r": 0
+      },
+      "box": {
+       "l": 61,
+       "t": 34,
+       "r": 60,
+       "b": 35
+      },
+      "spanW": 0.9185236768802229,
+      "spanH": 0.9231678486997635,
+      "boxShare": 0.847951526765312,
+      "kept": 0.05709812520990142,
+      "dominant": "#b4c4bc",
+      "contrast": 10.34,
+      "tones": 4
+     },
+     "W": 1440,
+     "hints": [
+      "Frame: `section#inicio > div.hero-background` (a gradient ground), 1440×850 px, ground #0d1310, a gradient; the visual is 100% of its area.",
+      "Drawn content spans 92% of the frame's width and 92% of its height (85% of its area); ink on 6% of the frame; empty margin 34px above, 60px right, 35px below, 61px left of it in a 1440×850px frame; bars, borders and rules are not counted as content.",
+      "Canvas: drawn by script.",
+      "Colour: the largest drawn tone #b4c4bc on the frame's ground #0d1310: 10.34:1; 4 colours make 80% of its drawn pixels (flat: few tones).",
+      "Against the page: the frame's ground #0d1310 on #141c14: 1.08:1 (the frame barely separates from the page by colour)."
+     ]
+    },
+    {
+     "type": "raster",
+     "kind": "raster",
+     "sel": "article#projeto-chamados > div.featured-visual > img",
+     "section": "section#projetos",
+     "marks": [],
+     "r": {
+      "x": 130,
+      "y": 1681.78125,
+      "w": 678.328125,
+      "h": 387.609375
+     },
+     "frame": {
+      "sel": "article#projeto-chamados > div.featured-visual",
+      "self": false,
+      "why": "its own ground",
+      "r": {
+       "x": 130,
+       "y": 1681.78125,
+       "w": 678.328125,
+       "h": 387.609375
+      },
+      "radius": 0,
+      "ground": "#171d19",
+      "gradient": false,
+      "shadow": false,
+      "border": false
+     },
+     "behind": "#171d19",
+     "raster": {
+      "src": "chamados-800.webp",
+      "data": false,
+      "nw": 600,
+      "nh": 321,
+      "complete": true,
+      "broken": false,
+      "fit": "cover",
+      "rw": 678.328125,
+      "rh": 387.609375,
+      "alt": "Documentação Swagger da API SistemaChamadosAPI, com operações para chamados.",
+      "placeholder": false
+     },
+     "canvasNote": "",
+     "id": "D2",
+     "file": "d02.png",
+     "crop": {
+      "x": 106,
+      "y": 1657,
+      "w": 727,
+      "h": 437
+     },
+     "cut": false,
+     "fr": {
+      "x": 130,
+      "y": 1681.78125,
+      "w": 678.328125,
+      "h": 387.609375
+     },
+     "px": {
+      "ground": "#171d19",
+      "ink": 0.33554012345679013,
+      "insetCss": 2,
+      "frameCss": {
+       "w": 679,
+       "h": 388
+      },
+      "bars": {
+       "rows": 17,
+       "cols": 0
+      },
+      "around": "#0c1414",
+      "frameContrast": 1.09,
+      "edgeBars": {
+       "t": 6,
+       "b": 0,
+       "l": 0,
+       "r": 0
+      },
+      "box": {
+       "l": 2,
+       "t": 0,
+       "r": 2,
+       "b": 54
+      },
+      "spanW": 1,
+      "spanH": 0.8489583333333334,
+      "boxShare": 0.8489583333333334,
+      "kept": 0.29141203703703705,
+      "dominant": "#2c2c34",
+      "contrast": 1.24,
+      "tones": 8
+     },
+     "W": 1440,
+     "hints": [
+      "Frame: `article#projeto-chamados > div.featured-visual` (its own ground), 678×388 px, ground #171d19; the visual is 100% of its area.",
+      "Drawn content spans 100% of the frame's width and 85% of its height (85% of its area); ink on 34% of the frame; empty margin 0px above, 2px right, 54px below, 2px left of it in a 679×388px frame (inside a 6px bar along the top); bars, borders and rules are not counted as content.",
+      "Raster: chamados-800.webp is 600×321, drawn at 678×388 css px (object-fit cover): 2.42 device px per file px on a 2x screen, soft (it needs a file 1450 px wide).",
+      "Placeholder: not by name, mark or an empty picture.",
+      "Colour: the largest drawn tone #2c2c34 on the frame's ground #171d19: 1.24:1 (under 1.5:1: tone on tone, it barely separates from its ground); 8 colours make 80% of its drawn pixels.",
+      "Against the page: the frame's ground #171d19 on #0c1414: 1.09:1 (the frame barely separates from the page by colour)."
+     ]
+    },
+    {
+     "type": "mark",
+     "kind": "figure",
+     "sel": "article#projeto-financeiro > div.project-visual",
+     "section": "main#conteudo",
+     "marks": [
+      "data-subject=\"ControleFinanceiroCLI\""
+     ],
+     "r": {
+      "x": 130,
+      "y": 2547.34375,
+      "w": 390.59375,
+      "h": 180
+     },
+     "frame": {
+      "sel": "(its own box)",
+      "self": true,
+      "why": "its own ground",
+      "r": {
+       "x": 130,
+       "y": 2547.34375,
+       "w": 390.59375,
+       "h": 180
+      },
+      "radius": 0,
+      "ground": "#18211b",
+      "gradient": false,
+      "shadow": false,
+      "border": false
+     },
+     "behind": "#121915",
+     "canvasNote": "",
+     "id": "D3",
+     "file": "d03.png",
+     "crop": {
+      "x": 106,
+      "y": 2523,
+      "w": 439,
+      "h": 229
+     },
+     "cut": false,
+     "fr": {
+      "x": 130,
+      "y": 2547.34375,
+      "w": 390.59375,
+      "h": 180
+     },
+     "px": {
+      "ground": "#18211b",
+      "ink": 0.06486375381724219,
+      "insetCss": 2,
+      "frameCss": {
+       "w": 391,
+       "h": 180
+      },
+      "bars": {
+       "rows": 0,
+       "cols": 0
+      },
+      "around": "#141c14",
+      "frameContrast": 1.05,
+      "edgeBars": {
+       "t": 0,
+       "b": 0,
+       "l": 0,
+       "r": 0
+      },
+      "box": {
+       "l": 36,
+       "t": 73,
+       "r": 31,
+       "b": 74
+      },
+      "spanW": 0.8372093023255814,
+      "spanH": 0.1875,
+      "boxShare": 0.1569767441860465,
+      "kept": 0.06486375381724219,
+      "dominant": "#c4ccc4",
+      "contrast": 10.05,
+      "tones": 2
+     },
+     "W": 1440,
+     "hints": [
+      "Frame: its own box (its own ground), ground #18211b.",
+      "Drawn content spans 84% of the frame's width and 19% of its height (16% of its area); ink on 6% of the frame; empty margin 73px above, 31px right, 74px below, 36px left of it in a 391×180px frame; the widest, 74px below the content. Under 35% of its frame: the share the gate's small-in-frame (a drawing) and view-thin (a view) WARN at.",
+      "Colour: the largest drawn tone #c4ccc4 on the frame's ground #18211b: 10.05:1; 2 colours make 80% of its drawn pixels (flat: few tones).",
+      "Against the page: the frame's ground #18211b on #141c14: 1.05:1 (the frame barely separates from the page by colour)."
+     ]
+    },
+    {
+     "type": "raster",
+     "kind": "raster",
+     "sel": "article#projeto-api-rest > div.project-visual > img",
+     "section": "main#conteudo",
+     "marks": [
+      "data-subject=\"API-REST2.0\""
+     ],
+     "r": {
+      "x": 130,
+      "y": 2827.234375,
+      "w": 390.59375,
+      "h": 190.40625
+     },
+     "frame": {
+      "sel": "article#projeto-api-rest > div.project-visual",
+      "self": false,
+      "why": "its own ground",
+      "r": {
+       "x": 130,
+       "y": 2827.234375,
+       "w": 390.59375,
+       "h": 190.40625
+      },
+      "radius": 0,
+      "ground": "#18211b",
+      "gradient": false,
+      "shadow": false,
+      "border": false
+     },
+     "behind": "#18211b",
+     "raster": {
+      "src": "api-rest-800.webp",
+      "data": false,
+      "nw": 429,
+      "nh": 209,
+      "complete": true,
+      "broken": false,
+      "fit": "cover",
+      "rw": 390.59375,
+      "rh": 190.40625,
+      "alt": "Interface de teste de uma API REST com endpoints e resposta JSON.",
+      "placeholder": false
+     },
+     "canvasNote": "",
+     "id": "D4",
+     "file": "d04.png",
+     "crop": {
+      "x": 106,
+      "y": 2803,
+      "w": 439,
+      "h": 239
+     },
+     "cut": false,
+     "fr": {
+      "x": 130,
+      "y": 2827.234375,
+      "w": 390.59375,
+      "h": 190.40625
+     },
+     "px": {
+      "ground": "#2c2d2a",
+      "ink": 0.166618303417209,
+      "insetCss": 2,
+      "frameCss": {
+       "w": 391,
+       "h": 191
+      },
+      "bars": {
+       "rows": 13,
+       "cols": 2
+      },
+      "around": "#141c14",
+      "frameContrast": 1.26,
+      "edgeBars": {
+       "t": 13,
+       "b": 0,
+       "l": 0,
+       "r": 0
+      },
+      "box": {
+       "l": 2,
+       "t": 0,
+       "r": 2,
+       "b": 3
+      },
+      "spanW": 1,
+      "spanH": 0.9251336898395722,
+      "boxShare": 0.9251336898395722,
+      "kept": 0.09234617032154652,
+      "dominant": "#3c3c3c",
+      "contrast": 1.25,
+      "tones": 235
+     },
+     "W": 1440,
+     "hints": [
+      "Frame: `article#projeto-api-rest > div.project-visual` (its own ground), 391×190 px, ground #18211b; the visual is 100% of its area.",
+      "Drawn content spans 100% of the frame's width and 93% of its height (93% of its area); ink on 17% of the frame; empty margin 0px above, 2px right, 3px below, 2px left of it in a 391×191px frame (inside a 13px bar along the top); bars, borders and rules are not counted as content.",
+      "Raster: api-rest-800.webp is 429×209, drawn at 391×190 css px (object-fit cover): 1.82 device px per file px on a 2x screen, soft (it needs a file 782 px wide).",
+      "Placeholder: not by name, mark or an empty picture.",
+      "Colour: the largest drawn tone #3c3c3c on the frame's ground #2c2d2a: 1.25:1 (under 1.5:1: tone on tone, it barely separates from its ground); 235 colours make 80% of its drawn pixels.",
+      "Against the page: the frame's ground #2c2d2a on #141c14: 1.26:1."
+     ]
+    },
+    {
+     "type": "raster",
+     "kind": "raster",
+     "sel": "article#projeto-rox > div.project-visual > img",
+     "section": "main#conteudo",
+     "marks": [
+      "data-subject=\"Landing Page ROX BJJ Planalto\""
+     ],
+     "r": {
+      "x": 130,
+      "y": 3099.640625,
+      "w": 390.59375,
+      "h": 210.90625
+     },
+     "frame": {
+      "sel": "article#projeto-rox > div.project-visual",
+      "self": false,
+      "why": "its own ground",
+      "r": {
+       "x": 130,
+       "y": 3099.640625,
+       "w": 390.59375,
+       "h": 210.90625
+      },
+      "radius": 0,
+      "ground": "#18211b",
+      "gradient": false,
+      "shadow": false,
+      "border": false
+     },
+     "behind": "#18211b",
+     "raster": {
+      "src": "rox-800.webp",
+      "data": false,
+      "nw": 429,
+      "nh": 232,
+      "complete": true,
+      "broken": false,
+      "fit": "cover",
+      "rw": 390.59375,
+      "rh": 210.90625,
+      "alt": "Página inicial do site institucional ROX BJJ Planalto.",
+      "placeholder": false
+     },
+     "canvasNote": "",
+     "id": "D5",
+     "file": "d05.png",
+     "crop": {
+      "x": 106,
+      "y": 3075,
+      "w": 439,
+      "h": 260
+     },
+     "cut": false,
+     "fr": {
+      "x": 130,
+      "y": 3099.640625,
+      "w": 390.59375,
+      "h": 210.90625
+     },
+     "px": {
+      "ground": "#18211b",
+      "ink": 0.747356726460198,
+      "insetCss": 2,
+      "frameCss": {
+       "w": 391,
+       "h": 211
+      },
+      "bars": {
+       "rows": 2,
+       "cols": 17
+      },
+      "around": "#141c14",
+      "frameContrast": 1.05,
+      "edgeBars": {
+       "t": 0,
+       "b": 0,
+       "l": 0,
+       "r": 6
+      },
+      "box": {
+       "l": 2,
+       "t": 2,
+       "r": 0,
+       "b": 2
+      },
+      "spanW": 0.9844961240310077,
+      "spanH": 1,
+      "boxShare": 0.9844961240310077,
+      "kept": 0.6976369696288807,
+      "dominant": "#0c0c0c",
+      "contrast": 1.19,
+      "tones": 43
+     },
+     "W": 1440,
+     "hints": [
+      "Frame: `article#projeto-rox > div.project-visual` (its own ground), 391×211 px, ground #18211b; the visual is 100% of its area.",
+      "Drawn content spans 98% of the frame's width and 100% of its height (98% of its area); ink on 75% of the frame; empty margin 2px above, 0px right, 2px below, 2px left of it in a 391×211px frame (inside a 6px bar on the right); bars, borders and rules are not counted as content.",
+      "Raster: rox-800.webp is 429×232, drawn at 391×211 css px (object-fit cover): 1.82 device px per file px on a 2x screen, soft (it needs a file 782 px wide).",
+      "Placeholder: not by name, mark or an empty picture.",
+      "Colour: the largest drawn tone #0c0c0c on the frame's ground #18211b: 1.19:1 (under 1.5:1: tone on tone, it barely separates from its ground); 43 colours make 80% of its drawn pixels.",
+      "Against the page: the frame's ground #18211b on #141c14: 1.05:1 (the frame barely separates from the page by colour)."
+     ]
+    },
+    {
+     "type": "raster",
+     "kind": "raster",
+     "sel": "article#projeto-certificados > div.project-visual > img",
+     "section": "main#conteudo",
+     "marks": [
+      "data-subject=\"Automação de Certificados eSTEAMuLab\""
+     ],
+     "r": {
+      "x": 130,
+      "y": 3392.546875,
+      "w": 390.59375,
+      "h": 214.328125
+     },
+     "frame": {
+      "sel": "article#projeto-certificados > div.project-visual",
+      "self": false,
+      "why": "its own ground",
+      "r": {
+       "x": 130,
+       "y": 3392.546875,
+       "w": 390.59375,
+       "h": 214.328125
+      },
+      "radius": 0,
+      "ground": "#18211b",
+      "gradient": false,
+      "shadow": false,
+      "border": false
+     },
+     "behind": "#18211b",
+     "raster": {
+      "src": "certificados-planilha-800.webp",
+      "data": false,
+      "nw": 429,
+      "nh": 235,
+      "complete": true,
+      "broken": false,
+      "fit": "cover",
+      "rw": 390.59375,
+      "rh": 214.328125,
+      "alt": "Planilha de presença e painel de automação de certificados do eSTEAMuLab.",
+      "placeholder": false
+     },
+     "canvasNote": "",
+     "id": "D6",
+     "file": "d06.png",
+     "crop": {
+      "x": 106,
+      "y": 3368,
+      "w": 439,
+      "h": 263
+     },
+     "cut": false,
+     "fr": {
+      "x": 130,
+      "y": 3392.546875,
+      "w": 390.59375,
+      "h": 214.328125
+     },
+     "px": {
+      "ground": "#fdfdfe",
+      "ink": 0.23433385992627698,
+      "insetCss": 2,
+      "frameCss": {
+       "w": 391,
+       "h": 215
+      },
+      "bars": {
+       "rows": 2,
+       "cols": 0
+      },
+      "around": "#141c14",
+      "frameContrast": 17.17,
+      "edgeBars": {
+       "t": 0,
+       "b": 0,
+       "l": 0,
+       "r": 0
+      },
+      "box": {
+       "l": 2,
+       "t": 2,
+       "r": 2,
+       "b": 2
+      },
+      "spanW": 1,
+      "spanH": 1,
+      "boxShare": 1,
+      "kept": 0.22574917030995506,
+      "dominant": "#f4f4f4",
+      "contrast": 1.08,
+      "tones": 80
+     },
+     "W": 1440,
+     "hints": [
+      "Frame: `article#projeto-certificados > div.project-visual` (its own ground), 391×214 px, ground #18211b; the visual is 100% of its area.",
+      "Drawn content spans 100% of the frame's width and 100% of its height (100% of its area); ink on 23% of the frame; empty margin 2px above, 2px right, 2px below, 2px left of it in a 391×215px frame; bars, borders and rules are not counted as content.",
+      "Raster: certificados-planilha-800.webp is 429×235, drawn at 391×214 css px (object-fit cover): 1.82 device px per file px on a 2x screen, soft (it needs a file 783 px wide).",
+      "Placeholder: not by name, mark or an empty picture.",
+      "Colour: the largest drawn tone #f4f4f4 on the frame's ground #fdfdfe: 1.08:1 (under 1.5:1: tone on tone, it barely separates from its ground); 80 colours make 80% of its drawn pixels.",
+      "Against the page: the frame's ground #fdfdfe on #141c14: 17.17:1."
+     ]
+    },
+    {
+     "type": "mark",
+     "kind": "figure",
+     "sel": "article#projeto-poo-ts > div.project-visual",
+     "section": "main#conteudo",
+     "marks": [
+      "data-subject=\"Projeto-Pratico-POO-TS\""
+     ],
+     "r": {
+      "x": 130,
+      "y": 3693.3125,
+      "w": 390.59375,
+      "h": 180
+     },
+     "frame": {
+      "sel": "(its own box)",
+      "self": true,
+      "why": "its own ground",
+      "r": {
+       "x": 130,
+       "y": 3693.3125,
+       "w": 390.59375,
+       "h": 180
+      },
+      "radius": 0,
+      "ground": "#18211b",
+      "gradient": false,
+      "shadow": false,
+      "border": false
+     },
+     "behind": "#121915",
+     "canvasNote": "",
+     "id": "D7",
+     "file": "d07.png",
+     "crop": {
+      "x": 106,
+      "y": 3669,
+      "w": 439,
+      "h": 229
+     },
+     "cut": false,
+     "fr": {
+      "x": 130,
+      "y": 3693.3125,
+      "w": 390.59375,
+      "h": 180
+     },
+     "px": {
+      "ground": "#18211b",
+      "ink": 0.06386539816772376,
+      "insetCss": 2,
+      "frameCss": {
+       "w": 391,
+       "h": 180
+      },
+      "bars": {
+       "rows": 0,
+       "cols": 0
+      },
+      "around": "#141c14",
+      "frameContrast": 1.05,
+      "edgeBars": {
+       "t": 0,
+       "b": 0,
+       "l": 0,
+       "r": 0
+      },
+      "box": {
+       "l": 31,
+       "t": 73,
+       "r": 28,
+       "b": 74
+      },
+      "spanW": 0.8578811369509044,
+      "spanH": 0.1875,
+      "boxShare": 0.16085271317829458,
+      "kept": 0.06386539816772376,
+      "dominant": "#c4ccc4",
+      "contrast": 10.05,
+      "tones": 1
+     },
+     "W": 1440,
+     "hints": [
+      "Frame: its own box (its own ground), ground #18211b.",
+      "Drawn content spans 86% of the frame's width and 19% of its height (16% of its area); ink on 6% of the frame; empty margin 73px above, 28px right, 74px below, 31px left of it in a 391×180px frame; the widest, 74px below the content. Under 35% of its frame: the share the gate's small-in-frame (a drawing) and view-thin (a view) WARN at.",
+      "Colour: the largest drawn tone #c4ccc4 on the frame's ground #18211b: 10.05:1; 1 colour make 80% of its drawn pixels (flat: few tones).",
+      "Against the page: the frame's ground #18211b on #141c14: 1.05:1 (the frame barely separates from the page by colour)."
+     ]
+    }
+   ]
+  },
+  {
+   "width": 390,
+   "found": 6,
+   "sections": [],
+   "visuals": [
+    {
+     "type": "raster",
+     "kind": "raster",
+     "sel": "article#projeto-chamados > div.featured-visual > img",
+     "section": "section#projetos",
+     "marks": [],
+     "r": {
+      "x": 16,
+      "y": 1581.34375,
+      "w": 358,
+      "h": 246.890625
+     },
+     "frame": {
+      "sel": "article#projeto-chamados > div.featured-visual",
+      "self": false,
+      "why": "its own ground",
+      "r": {
+       "x": 16,
+       "y": 1581.34375,
+       "w": 358,
+       "h": 246.890625
+      },
+      "radius": 0,
+      "ground": "#171d19",
+      "gradient": false,
+      "shadow": false,
+      "border": false
+     },
+     "behind": "#171d19",
+     "raster": {
+      "src": "chamados-800.webp",
+      "data": false,
+      "nw": 358,
+      "nh": 191,
+      "complete": true,
+      "broken": false,
+      "fit": "cover",
+      "rw": 358,
+      "rh": 246.890625,
+      "alt": "Documentação Swagger da API SistemaChamadosAPI, com operações para chamados.",
+      "placeholder": false
+     },
+     "canvasNote": "",
+     "id": "M1",
+     "file": "m01.png",
+     "crop": {
+      "x": 0,
+      "y": 1557,
+      "w": 390,
+      "h": 296
+     },
+     "cut": false,
+     "fr": {
+      "x": 16,
+      "y": 1581.34375,
+      "w": 358,
+      "h": 246.890625
+     },
+     "px": {
+      "ground": "#171d19",
+      "ink": 0.3416800353397968,
+      "insetCss": 2,
+      "frameCss": {
+       "w": 358,
+       "h": 247
+      },
+      "bars": {
+       "rows": 8,
+       "cols": 0
+      },
+      "around": "#0c1414",
+      "frameContrast": 1.09,
+      "edgeBars": {
+       "t": 0,
+       "b": 0,
+       "l": 0,
+       "r": 0
+      },
+      "box": {
+       "l": 2,
+       "t": 4,
+       "r": 2,
+       "b": 34
+      },
+      "spanW": 1,
+      "spanH": 0.8600823045267489,
+      "boxShare": 0.8600823045267489,
+      "kept": 0.3087233498407384,
+      "dominant": "#2c2c34",
+      "contrast": 1.24,
+      "tones": 5
+     },
+     "W": 390,
+     "hints": [
+      "Frame: `article#projeto-chamados > div.featured-visual` (its own ground), 358×247 px, ground #171d19; the visual is 100% of its area.",
+      "Drawn content spans 100% of the frame's width and 86% of its height (86% of its area); ink on 34% of the frame; empty margin 4px above, 2px right, 34px below, 2px left of it in a 358×247px frame; bars, borders and rules are not counted as content.",
+      "Raster: chamados-800.webp is 358×191, drawn at 358×247 css px (object-fit cover): 2.59 device px per file px on a 2x screen, soft (it needs a file 926 px wide).",
+      "Placeholder: not by name, mark or an empty picture.",
+      "Colour: the largest drawn tone #2c2c34 on the frame's ground #171d19: 1.24:1 (under 1.5:1: tone on tone, it barely separates from its ground); 5 colours make 80% of its drawn pixels.",
+      "Against the page: the frame's ground #171d19 on #0c1414: 1.09:1 (the frame barely separates from the page by colour)."
+     ]
+    },
+    {
+     "type": "mark",
+     "kind": "figure",
+     "sel": "article#projeto-financeiro > div.project-visual",
+     "section": "main#conteudo",
+     "marks": [
+      "data-subject=\"ControleFinanceiroCLI\""
+     ],
+     "r": {
+      "x": 16,
+      "y": 2509.453125,
+      "w": 358,
+      "h": 190
+     },
+     "frame": {
+      "sel": "(its own box)",
+      "self": true,
+      "why": "its own ground",
+      "r": {
+       "x": 16,
+       "y": 2509.453125,
+       "w": 358,
+       "h": 190
+      },
+      "radius": 0,
+      "ground": "#18211b",
+      "gradient": false,
+      "shadow": false,
+      "border": false
+     },
+     "behind": "#121915",
+     "canvasNote": "",
+     "id": "M2",
+     "file": "m02.png",
+     "crop": {
+      "x": 0,
+      "y": 2485,
+      "w": 390,
+      "h": 239
+     },
+     "cut": false,
+     "fr": {
+      "x": 16,
+      "y": 2509.453125,
+      "w": 358,
+      "h": 190
+     },
+     "px": {
+      "ground": "#18211b",
+      "ink": 0.026350160986574327,
+      "insetCss": 2,
+      "frameCss": {
+       "w": 358,
+       "h": 190
+      },
+      "bars": {
+       "rows": 0,
+       "cols": 0
+      },
+      "around": "#141c14",
+      "frameContrast": 1.05,
+      "edgeBars": {
+       "t": 0,
+       "b": 0,
+       "l": 0,
+       "r": 0
+      },
+      "box": {
+       "l": 82,
+       "t": 84,
+       "r": 79,
+       "b": 85
+      },
+      "spanW": 0.556497175141243,
+      "spanH": 0.11290322580645161,
+      "boxShare": 0.0628303262256242,
+      "kept": 0.026350160986574327,
+      "dominant": "#c4ccc4",
+      "contrast": 10.05,
+      "tones": 8
+     },
+     "W": 390,
+     "hints": [
+      "Frame: its own box (its own ground), ground #18211b.",
+      "Drawn content spans 56% of the frame's width and 11% of its height (6% of its area); ink on 3% of the frame; empty margin 84px above, 79px right, 85px below, 82px left of it in a 358×190px frame; the widest, 85px below the content. Under 35% of its frame: the share the gate's small-in-frame (a drawing) and view-thin (a view) WARN at.",
+      "Colour: the largest drawn tone #c4ccc4 on the frame's ground #18211b: 10.05:1; 8 colours make 80% of its drawn pixels.",
+      "Against the page: the frame's ground #18211b on #141c14: 1.05:1 (the frame barely separates from the page by colour)."
+     ]
+    },
+    {
+     "type": "raster",
+     "kind": "raster",
+     "sel": "article#projeto-api-rest > div.project-visual > img",
+     "section": "main#conteudo",
+     "marks": [
+      "data-subject=\"API-REST2.0\""
+     ],
+     "r": {
+      "x": 16,
+      "y": 3035.59375,
+      "w": 358,
+      "h": 190
+     },
+     "frame": {
+      "sel": "article#projeto-api-rest > div.project-visual",
+      "self": false,
+      "why": "its own ground",
+      "r": {
+       "x": 16,
+       "y": 3035.59375,
+       "w": 358,
+       "h": 190
+      },
+      "radius": 0,
+      "ground": "#18211b",
+      "gradient": false,
+      "shadow": false,
+      "border": false
+     },
+     "behind": "#18211b",
+     "raster": {
+      "src": "api-rest-800.webp",
+      "data": false,
+      "nw": 358,
+      "nh": 174,
+      "complete": true,
+      "broken": false,
+      "fit": "cover",
+      "rw": 358,
+      "rh": 190,
+      "alt": "Interface de teste de uma API REST com endpoints e resposta JSON.",
+      "placeholder": false
+     },
+     "canvasNote": "",
+     "id": "M3",
+     "file": "m03.png",
+     "crop": {
+      "x": 0,
+      "y": 3011,
+      "w": 390,
+      "h": 239
+     },
+     "cut": false,
+     "fr": {
+      "x": 16,
+      "y": 3035.59375,
+      "w": 358,
+      "h": 190
+     },
+     "px": {
+      "ground": "#2c2d2a",
+      "ink": 0.16543648624020413,
+      "insetCss": 2,
+      "frameCss": {
+       "w": 358,
+       "h": 190
+      },
+      "bars": {
+       "rows": 14,
+       "cols": 0
+      },
+      "around": "#141c14",
+      "frameContrast": 1.26,
+      "edgeBars": {
+       "t": 14,
+       "b": 0,
+       "l": 0,
+       "r": 0
+      },
+      "box": {
+       "l": 2,
+       "t": 0,
+       "r": 2,
+       "b": 2
+      },
+      "spanW": 1,
+      "spanH": 0.9247311827956989,
+      "boxShare": 0.9247311827956989,
+      "kept": 0.0900006074965069,
+      "dominant": "#3c3c3c",
+      "contrast": 1.26,
+      "tones": 228
+     },
+     "W": 390,
+     "hints": [
+      "Frame: `article#projeto-api-rest > div.project-visual` (its own ground), 358×190 px, ground #18211b; the visual is 100% of its area.",
+      "Drawn content spans 100% of the frame's width and 92% of its height (92% of its area); ink on 17% of the frame; empty margin 0px above, 2px right, 2px below, 2px left of it in a 358×190px frame (inside a 14px bar along the top); bars, borders and rules are not counted as content.",
+      "Raster: api-rest-800.webp is 358×174, drawn at 358×190 css px (object-fit cover): 2.18 device px per file px on a 2x screen, soft (it needs a file 782 px wide).",
+      "Placeholder: not by name, mark or an empty picture.",
+      "Colour: the largest drawn tone #3c3c3c on the frame's ground #2c2d2a: 1.26:1 (under 1.5:1: tone on tone, it barely separates from its ground); 228 colours make 80% of its drawn pixels.",
+      "Against the page: the frame's ground #2c2d2a on #141c14: 1.26:1."
+     ]
+    },
+    {
+     "type": "raster",
+     "kind": "raster",
+     "sel": "article#projeto-rox > div.project-visual > img",
+     "section": "main#conteudo",
+     "marks": [
+      "data-subject=\"Landing Page ROX BJJ Planalto\""
+     ],
+     "r": {
+      "x": 16,
+      "y": 3573.84375,
+      "w": 358,
+      "h": 193.3125
+     },
+     "frame": {
+      "sel": "article#projeto-rox > div.project-visual",
+      "self": false,
+      "why": "its own ground",
+      "r": {
+       "x": 16,
+       "y": 3573.84375,
+       "w": 358,
+       "h": 193.3125
+      },
+      "radius": 0,
+      "ground": "#18211b",
+      "gradient": false,
+      "shadow": false,
+      "border": false
+     },
+     "behind": "#18211b",
+     "raster": {
+      "src": "rox-800.webp",
+      "data": false,
+      "nw": 358,
+      "nh": 193,
+      "complete": true,
+      "broken": false,
+      "fit": "cover",
+      "rw": 358,
+      "rh": 193.3125,
+      "alt": "Página inicial do site institucional ROX BJJ Planalto.",
+      "placeholder": false
+     },
+     "canvasNote": "",
+     "id": "M4",
+     "file": "m04.png",
+     "crop": {
+      "x": 0,
+      "y": 3549,
+      "w": 390,
+      "h": 243
+     },
+     "cut": false,
+     "fr": {
+      "x": 16,
+      "y": 3573.84375,
+      "w": 358,
+      "h": 193.3125
+     },
+     "px": {
+      "ground": "#18211b",
+      "ink": 0.7492153170119272,
+      "insetCss": 2,
+      "frameCss": {
+       "w": 358,
+       "h": 193
+      },
+      "bars": {
+       "rows": 2,
+       "cols": 18
+      },
+      "around": "#141c14",
+      "frameContrast": 1.05,
+      "edgeBars": {
+       "t": 0,
+       "b": 0,
+       "l": 0,
+       "r": 5
+      },
+      "box": {
+       "l": 2,
+       "t": 2,
+       "r": 0,
+       "b": 2
+      },
+      "spanW": 0.9858757062146892,
+      "spanH": 1,
+      "boxShare": 0.9858757062146892,
+      "kept": 0.6923444833049353,
+      "dominant": "#0c0c0c",
+      "contrast": 1.19,
+      "tones": 44
+     },
+     "W": 390,
+     "hints": [
+      "Frame: `article#projeto-rox > div.project-visual` (its own ground), 358×193 px, ground #18211b; the visual is 100% of its area.",
+      "Drawn content spans 99% of the frame's width and 100% of its height (99% of its area); ink on 75% of the frame; empty margin 2px above, 0px right, 2px below, 2px left of it in a 358×193px frame (inside a 5px bar on the right); bars, borders and rules are not counted as content.",
+      "Raster: rox-800.webp is 358×193, drawn at 358×193 css px (object-fit cover): 2 device px per file px on a 2x screen, soft (it needs a file 718 px wide).",
+      "Placeholder: not by name, mark or an empty picture.",
+      "Colour: the largest drawn tone #0c0c0c on the frame's ground #18211b: 1.19:1 (under 1.5:1: tone on tone, it barely separates from its ground); 44 colours make 80% of its drawn pixels.",
+      "Against the page: the frame's ground #18211b on #141c14: 1.05:1 (the frame barely separates from the page by colour)."
+     ]
+    },
+    {
+     "type": "raster",
+     "kind": "raster",
+     "sel": "article#projeto-certificados > div.project-visual > img",
+     "section": "main#conteudo",
+     "marks": [
+      "data-subject=\"Automação de Certificados eSTEAMuLab\""
+     ],
+     "r": {
+      "x": 16,
+      "y": 4103.296875,
+      "w": 358,
+      "h": 196.4375
+     },
+     "frame": {
+      "sel": "article#projeto-certificados > div.project-visual",
+      "self": false,
+      "why": "its own ground",
+      "r": {
+       "x": 16,
+       "y": 4103.296875,
+       "w": 358,
+       "h": 196.4375
+      },
+      "radius": 0,
+      "ground": "#18211b",
+      "gradient": false,
+      "shadow": false,
+      "border": false
+     },
+     "behind": "#18211b",
+     "raster": {
+      "src": "certificados-planilha-800.webp",
+      "data": false,
+      "nw": 358,
+      "nh": 196,
+      "complete": true,
+      "broken": false,
+      "fit": "cover",
+      "rw": 358,
+      "rh": 196.4375,
+      "alt": "Planilha de presença e painel de automação de certificados do eSTEAMuLab.",
+      "placeholder": false
+     },
+     "canvasNote": "",
+     "id": "M5",
+     "file": "m05.png",
+     "crop": {
+      "x": 0,
+      "y": 4079,
+      "w": 390,
+      "h": 245
+     },
+     "cut": false,
+     "fr": {
+      "x": 16,
+      "y": 4103.296875,
+      "w": 358,
+      "h": 196.4375
+     },
+     "px": {
+      "ground": "#fdfdfe",
+      "ink": 0.2257238700564972,
+      "insetCss": 2,
+      "frameCss": {
+       "w": 358,
+       "h": 196
+      },
+      "bars": {
+       "rows": 1,
+       "cols": 1
+      },
+      "around": "#141c14",
+      "frameContrast": 17.18,
+      "edgeBars": {
+       "t": 0,
+       "b": 0,
+       "l": 0,
+       "r": 0
+      },
+      "box": {
+       "l": 2,
+       "t": 2,
+       "r": 2,
+       "b": 2
+      },
+      "spanW": 1,
+      "spanH": 1,
+      "boxShare": 1,
+      "kept": 0.21842631826741996,
+      "dominant": "#f4f4f4",
+      "contrast": 1.09,
+      "tones": 81
+     },
+     "W": 390,
+     "hints": [
+      "Frame: `article#projeto-certificados > div.project-visual` (its own ground), 358×196 px, ground #18211b; the visual is 100% of its area.",
+      "Drawn content spans 100% of the frame's width and 100% of its height (100% of its area); ink on 23% of the frame; empty margin 2px above, 2px right, 2px below, 2px left of it in a 358×196px frame; bars, borders and rules are not counted as content.",
+      "Raster: certificados-planilha-800.webp is 358×196, drawn at 358×196 css px (object-fit cover): 2 device px per file px on a 2x screen, soft (it needs a file 718 px wide).",
+      "Placeholder: not by name, mark or an empty picture.",
+      "Colour: the largest drawn tone #f4f4f4 on the frame's ground #fdfdfe: 1.09:1 (under 1.5:1: tone on tone, it barely separates from its ground); 81 colours make 80% of its drawn pixels.",
+      "Against the page: the frame's ground #fdfdfe on #141c14: 17.18:1."
+     ]
+    },
+    {
+     "type": "mark",
+     "kind": "figure",
+     "sel": "article#projeto-poo-ts > div.project-visual",
+     "section": "main#conteudo",
+     "marks": [
+      "data-subject=\"Projeto-Pratico-POO-TS\""
+     ],
+     "r": {
+      "x": 16,
+      "y": 4661.34375,
+      "w": 358,
+      "h": 190
+     },
+     "frame": {
+      "sel": "(its own box)",
+      "self": true,
+      "why": "its own ground",
+      "r": {
+       "x": 16,
+       "y": 4661.34375,
+       "w": 358,
+       "h": 190
+      },
+      "radius": 0,
+      "ground": "#18211b",
+      "gradient": false,
+      "shadow": false,
+      "border": false
+     },
+     "behind": "#121915",
+     "canvasNote": "",
+     "id": "M6",
+     "file": "m06.png",
+     "crop": {
+      "x": 0,
+      "y": 4637,
+      "w": 390,
+      "h": 239
+     },
+     "cut": false,
+     "fr": {
+      "x": 16,
+      "y": 4661.34375,
+      "w": 358,
+      "h": 190
+     },
+     "px": {
+      "ground": "#18211b",
+      "ink": 0.026198286859850557,
+      "insetCss": 2,
+      "frameCss": {
+       "w": 358,
+       "h": 190
+      },
+      "bars": {
+       "rows": 0,
+       "cols": 0
+      },
+      "around": "#141c14",
+      "frameContrast": 1.05,
+      "edgeBars": {
+       "t": 0,
+       "b": 0,
+       "l": 0,
+       "r": 0
+      },
+      "box": {
+       "l": 79,
+       "t": 84,
+       "r": 77,
+       "b": 85
+      },
+      "spanW": 0.5706214689265536,
+      "spanH": 0.11290322580645161,
+      "boxShare": 0.0644250045562238,
+      "kept": 0.026198286859850557,
+      "dominant": "#c4ccc4",
+      "contrast": 10.05,
+      "tones": 8
+     },
+     "W": 390,
+     "hints": [
+      "Frame: its own box (its own ground), ground #18211b.",
+      "Drawn content spans 57% of the frame's width and 11% of its height (6% of its area); ink on 3% of the frame; empty margin 84px above, 77px right, 85px below, 79px left of it in a 358×190px frame; the widest, 85px below the content. Under 35% of its frame: the share the gate's small-in-frame (a drawing) and view-thin (a view) WARN at.",
+      "Colour: the largest drawn tone #c4ccc4 on the frame's ground #18211b: 10.05:1; 8 colours make 80% of its drawn pixels.",
+      "Against the page: the frame's ground #18211b on #141c14: 1.05:1 (the frame barely separates from the page by colour)."
+     ]
+    }
+   ]
+  }
+ ]
+}
