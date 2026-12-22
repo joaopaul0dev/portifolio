@@ -14,6 +14,9 @@ import './App.css'
 
 const email = 'joaopaulomedeiros2021@gmail.com'
 const github = 'https://github.com/joaopaul0dev'
+const linkedin =
+  'https://www.linkedin.com/in/jo%C3%A3o-paulo-de-medeiros-8692a7388'
+const instagram = 'https://www.instagram.com/joaopaul0dev/'
 
 const pageTitles: Record<string, string> = {
   '/': 'João Paulo de Medeiros Neto | Desenvolvedor Back-end & Fullstack',
@@ -296,9 +299,39 @@ function SiteLayout() {
       </main>
 
       <footer className="site-footer">
-        <div className="page-width wrap footer-inner">
-          <span>João Paulo de Medeiros Neto</span>
-          <span>Desenvolvimento de software · Natal, RN</span>
+        <section className="footer-contact" aria-labelledby="footer-contact-title">
+          <div className="page-width wrap footer-contact-inner">
+            <div className="footer-contact-copy">
+              <p className="section-kicker">Contato</p>
+              <h2 id="footer-contact-title">Tem algum projeto em mente?</h2>
+              <p>Vamos nos conectar e criar algo juntos.</p>
+              <a className="footer-email" href={`mailto:${email}`}>
+                <Mail aria-hidden="true" size={18} />
+                {email}
+              </a>
+            </div>
+            <div className="footer-socials" aria-labelledby="footer-social-title">
+              <h3 id="footer-social-title">Redes sociais</h3>
+              <div className="footer-social-links">
+                <a href={instagram} target="_blank" rel="noreferrer">
+                  <InstagramIcon />
+                  Instagram
+                  <ArrowUpRight aria-hidden="true" size={15} />
+                </a>
+                <a href={linkedin} target="_blank" rel="noreferrer">
+                  <LinkedInIcon />
+                  LinkedIn
+                  <ArrowUpRight aria-hidden="true" size={15} />
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+        <div className="footer-bottom">
+          <div className="page-width wrap footer-inner">
+            <span>João Paulo de Medeiros Neto</span>
+            <span>Desenvolvimento de software · Natal, RN</span>
+          </div>
         </div>
       </footer>
 
@@ -862,6 +895,64 @@ function BooksPreview() {
         </div>
       </div>
     </div>
+  )
+}
+
+function InstagramIcon() {
+  return (
+    <svg
+      className="footer-social-icon"
+      viewBox="0 0 24 24"
+      fill="none"
+      aria-hidden="true"
+    >
+      <rect
+        x="3"
+        y="3"
+        width="18"
+        height="18"
+        rx="5"
+        stroke="currentColor"
+        strokeWidth="2"
+      />
+      <circle
+        cx="12"
+        cy="12"
+        r="4"
+        stroke="currentColor"
+        strokeWidth="2"
+      />
+      <circle cx="17.5" cy="6.5" r="1.25" fill="currentColor" />
+    </svg>
+  )
+}
+
+function LinkedInIcon() {
+  return (
+    <svg
+      className="footer-social-icon"
+      viewBox="0 0 24 24"
+      fill="none"
+      aria-hidden="true"
+    >
+      <rect
+        x="3"
+        y="3"
+        width="18"
+        height="18"
+        rx="3"
+        stroke="currentColor"
+        strokeWidth="2"
+      />
+      <circle cx="8" cy="8" r="1.25" fill="currentColor" />
+      <path
+        d="M7 11v6m4-6v6m0-3.5c0-1.5.9-2.5 2.3-2.5s2.2.9 2.2 2.5V17"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
   )
 }
 

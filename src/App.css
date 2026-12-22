@@ -905,6 +905,114 @@
   background: #0d1310;
 }
 
+.footer-contact {
+  padding-block: clamp(4.5rem, 8vw, 7.5rem);
+  background:
+    radial-gradient(ellipse at 87% 20%, rgb(48 69 52 / 36%), transparent 45%),
+    #17221a;
+}
+
+.footer-contact-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
+  align-items: center;
+  gap: clamp(2rem, 6vw, 5rem);
+}
+
+.footer-contact-copy h2 {
+  max-width: 760px;
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(2.2rem, 5vw, 4.1rem);
+  font-weight: 540;
+  letter-spacing: -0.055em;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+
+.footer-contact-copy > p:not(.section-kicker) {
+  max-width: 44ch;
+  margin: 1rem 0 0;
+  color: #b5c0b7;
+  font-size: clamp(1rem, 1.5vw, 1.15rem);
+  line-height: 1.7;
+}
+
+.footer-email {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-top: 1.4rem;
+  color: var(--color-text);
+  font-size: clamp(1rem, 2vw, 1.3rem);
+  font-weight: 590;
+  text-decoration-color: rgb(195 209 194 / 55%);
+  text-underline-offset: 0.24em;
+  overflow-wrap: anywhere;
+  transition: color 160ms ease;
+}
+
+.footer-email:hover {
+  color: var(--color-accent);
+}
+
+.footer-socials {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid rgb(228 235 229 / 18%);
+  border-radius: 0.75rem;
+  background: rgb(11 16 13 / 32%);
+}
+
+.footer-socials h3 {
+  margin: 0 0 1.15rem;
+  color: #d7dfd8;
+  font-size: 1.05rem;
+  font-weight: 560;
+}
+
+.footer-social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.footer-social-icon {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 auto;
+}
+
+.footer-social-links a {
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid rgb(228 235 229 / 26%);
+  border-radius: 999px;
+  color: var(--color-text);
+  font-size: 0.94rem;
+  font-weight: 560;
+  text-decoration: none;
+  transition:
+    border-color 180ms ease,
+    background-color 180ms ease,
+    color 180ms ease,
+    transform 180ms ease;
+}
+
+.footer-social-links a:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-accent);
+  background: rgb(195 209 194 / 8%);
+  color: var(--color-accent);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgb(219 230 221 / 10%);
+  background: #0d1310;
+}
+
 .footer-inner {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
@@ -943,6 +1051,15 @@ a:focus-visible {
 
   .featured-project {
     gap: 1.5rem;
+  }
+
+  .footer-contact-inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+
+  .footer-socials {
+    width: min(100%, 560px);
   }
 
   .stack-groups {
