@@ -685,6 +685,11 @@
   border-bottom: 1px solid var(--color-border);
 }
 
+.technology-logo-loop {
+  margin-block: 0.75rem clamp(2.5rem, 5vw, 4rem);
+  color: #d3ddd4;
+}
+
 .stack-group {
   grid-column: span 4;
   padding: 1.8rem 0 2rem;

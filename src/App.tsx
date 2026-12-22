@@ -9,6 +9,7 @@ import { useGSAP } from '@gsap/react'
 import { Link, NavLink, Outlet, Route, Routes, useLocation } from 'react-router-dom'
 import LetterGlitch from './components/LetterGlitch'
 import TechText from './components/TechText'
+import TechnologyLogoLoop from './components/TechnologyLogoLoop'
 import { gsap, ScrollTrigger } from './lib/animations'
 import './App.css'
 
@@ -537,6 +538,7 @@ function AboutPage() {
             <p className="section-kicker">Ferramentas</p>
             <h2>Tecnologias em uso.</h2>
           </div>
+          <TechnologyLogoLoop />
           <div className="stack-groups">
             {stacks.map((group) => (
               <div className="stack-group" key={group.title}>
