@@ -507,8 +507,9 @@ function AboutPage() {
     <div className="route-page">
       <PageIntro
         eyebrow="Sobre mim"
-        title="Do dado à tela."
-        description="Tecnologia, curiosidade e atenção aos detalhes em cada etapa do desenvolvimento."
+        title="Oi tudo bem?"
+        description="João Paulo — dev back-end e fullstack, estudante de TI na UFRN. Transformo problemas do dia a dia em sistemas, APIs e interfaces que funcionam de verdade."
+        portrait
       />
 
       <section className="section about-section" data-reveal>
@@ -582,8 +583,8 @@ function ProjectsPage() {
     <div className="route-page">
       <PageIntro
         eyebrow="Projetos selecionados"
-        title="Do terminal ao navegador."
-        description="Aplicações, serviços e experiências web que transformam ideias em soluções."
+        title="Projetos recentes e contribuições."
+        description="Alguns dos meus projetos e trabalhos"
       />
 
       <section className="section featured-section" id="projeto-chamados" data-reveal>
@@ -642,7 +643,7 @@ function ResearchPage() {
     <div className="route-page">
       <PageIntro
         eyebrow="Pesquisa & reconhecimento"
-        title="Aprender, investigar, compartilhar."
+        title="Com oque estou envolvido"
         description="Minha trajetória acadêmica conecta tecnologia, educação e colaboração."
       />
 
@@ -727,16 +728,28 @@ function PageIntro({
   eyebrow,
   title,
   description,
+  portrait = false,
 }: {
   eyebrow: string
   title: string
   description: string
+  portrait?: boolean
 }) {
   return (
-    <section className="page-intro page-width wrap" data-enter>
-      <p className="section-kicker">{eyebrow}</p>
-      <h1>{title}</h1>
-      <p className="page-intro-description">{description}</p>
+    <section
+      className={`page-intro page-width wrap${portrait ? ' page-intro-with-photo' : ''}`}
+      data-enter
+    >
+      <div className="page-intro-copy">
+        <p className="section-kicker">{eyebrow}</p>
+        <h1>{title}</h1>
+        <p className="page-intro-description">{description}</p>
+      </div>
+      {portrait && (
+        <figure className="about-photo">
+          <img src="/img/joao.jpg" alt="João Paulo" />
+        </figure>
+      )}
     </section>
   )
 }
